@@ -1,0 +1,9 @@
+opencv-python
+numpy>=2.1.0
+PyYAML
+shutil; python_version >= "3.7"
+tempfile; python_version >= "3.7"
+ultralytics
+optuna
+pandas
+matplotlib
